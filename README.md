@@ -7,8 +7,8 @@ Vous trouverez ici les notes de cours des :
   * **CPI 1A UPSSITECH**
     * [Projet Professionnel](https://github.com/truillet/upssitech/tree/master/CPI/1A/Projet_Professionnel) **KUSI2AC3**
   * **CPI 2A UPSSITECH** 
-     * [Programmation en C 2](https://github.com/truillet/upssitech/tree/master/CUPGE/L2/SDD) **KUSI3AC1**
-     * [Projet d'intégration](https://github.com/truillet/upssitech/tree/master/CUPGE/L2/Projet) **KUSI4AC1**
+     * [Programmation en C 2](https://github.com/truillet/upssitech/tree/master/CPI/2A/Structures_de_Donnees) **KUSI3AC1**
+     * [Projet d'intégration](https://github.com/truillet/upssitech/tree/master/CPI/2A/Projet_Integration) **KUSI4AC1**
      * *Introduction aux Réseaux Informatiques* **KINUPR11**
  
 * **Cycle Ingénieur UPSSITECH** 
