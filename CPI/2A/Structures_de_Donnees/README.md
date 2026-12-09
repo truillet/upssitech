@@ -30,13 +30,13 @@ export LIBGL_ALWAYS_INDIRECT=1
 
 ## Travaux Pratiques
 
-* **TP 1** : [prise en main](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP1.md) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/sum.c) (2026)
-* **TP 2** : [utilisation de structure simple](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP2.md) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/jeucarte.c) (2026)
-* **TP 3 & 4** : [exploration de labyrinthes](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP3-4.md) et [début de solution](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/solutions/labyrinthe.zip) (2026)
+* **TP 1** : [prise en main](./TP/TP1.md) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/sum.c) (2026)
+* **TP 2** : [utilisation de structure simple](./TP/TP2.md) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/jeucarte.c) (2026)
+* **TP 3 & 4** : [exploration de labyrinthes](./TP/TP3-4.md) et [début de solution](./TP/solutions/labyrinthe.zip) (2026)
    * [implémentation d'une pile](https://github.com/truillet/upssitech/blob/master/CPI/2A/Structures_de_Donnees/code/stack.zip)
-* **TP 5** : [compilation séparée](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP5.md) et [solution](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/solutions/tp5.zip) (2026)
-* **TP 6 & 7** : [Graphes - partie 1](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP6-7.md) et [début de solution](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/solutions/tp6_7.zip) (2026)
-* **TP 8** : [Graphes - partie 2](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP8.md) (2025)
+* **TP 5** : [compilation séparée](./L2/SDD/TP/TP5.md) et [solution](./TP/solutions/tp5.zip) (2026)
+* **TP 6 & 7** : [Graphes - partie 1](./SDD/TP/TP6-7.md) et [début de solution](./TP/solutions/tp6_7.zip) (2026)
+* **TP 8** : [Graphes - partie 2](./TP/TP8.md) (2025)
 ```mermaid
  graph TD;
   A-->C;
@@ -48,9 +48,9 @@ export LIBGL_ALWAYS_INDIRECT=1
   E-->G;
   E-->F;
 ```
-* **TP 9** : [JNI - articuler java et langage C](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP9.md) (2025)
-* **TP 10** : [un middleware pour l'interaction](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TP10.md) (2025)
-* **TP bonus 1** : [arduino](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/SDD/TP/TPbonus.md) (2025)
+* **TP 9** : [JNI - articuler java et langage C](./TP/TP9.md) (2025)
+* **TP 10** : [un middleware pour l'interaction](./TP/TP10.md) (2025)
+* **TP bonus 1** : [arduino](./TP/TPbonus.md) (2025)
 
 ### Eléments
 __installer Java OpenJDK (téléchargement des paquets)__
