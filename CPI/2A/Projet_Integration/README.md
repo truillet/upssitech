@@ -10,10 +10,10 @@ Depuis 2024/2025, les élèves participent au  concours **[T'Hacka Voir](https:/
 ## Brainstorming/Idéation
  * [storyboards](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/Projet/supports/Storyboards_fr.pdf) et [Personnas](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/Projet/supports/Persona_fr.pdf)
 
-## Initialisation 
+## Outils pour la fabrication numérique 
 ### Programmation arduino/raspberry
 * *support arduino*
-  * [site officiel](https://www.arduino.cc)
+  * [site officiel arduino](https://www.arduino.cc)
   * [simulateur arduino/ESP32](https://wokwi.com)
   * Lien pour ajouter les cartes [DOIT ESP32 DEVKIT v1](https://espacerm.com/webgen/esp32intro) sur l'IDE arduino : *https://dl.espressif.com/dl/package_esp32_index.json*
   * [micropython et circuitpython](https://github.com/truillet/upssitech/blob/master/CUPGE/L2/Projet/supports/micropython.md)
@@ -36,18 +36,22 @@ Depuis 2024/2025, les élèves participent au  concours **[T'Hacka Voir](https:/
 
 ### Modélisation 3D
 * AutoDesk Fusion
+  * [Autodesk Fusion online](https://fusion.online.autodesk.com)  
 * [AutoDesk TinkerCad](https://www.tinkercad.com/dashboard/designs)
 * [Blender](https://www.blender.org)
 * [OpenSCAD](https://openscad.org)
 
-
 ### Impression 3D
 * [BambuStudio](https://bambulab.com/en/download/studio) (imprimantes 3D)
+   * [MakerWorld](https://makerworld.com/fr)
+* [OrcaStudio](https://github.com/jarczakpawel/OrcaStudio) (*fork de BambuStudio*)
+* [Creality Print](https://www.creality.com/eu/download)
 
-## Liens
-### outils
-* [arduino](https://www.arduino.cc)
-* [Autodesk Fusion online](https://fusion.online.autodesk.com)
+### Scan 3D
+
+### Découpe laser
+
+
 
 ### utilitaires
 * [Base64 image encoder](https://www.base64-image.de)
