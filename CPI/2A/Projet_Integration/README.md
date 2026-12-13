@@ -51,7 +51,8 @@ Depuis 2024/2025, les élèves participent au  concours **[T'Hacka Voir](https:/
 * [Creality Print](https://www.creality.com/eu/download)
 
 ### Scan 3D
-
+* [Creality Scan](https://www.crealitycloud.com/fr/downloads/software/creality-scan/Windows)
+  
 ### Découpe laser
 
 
