@@ -1,11 +1,10 @@
 # Structures de données / Langage C - KUSI2AC3
-[Eléments sur le déroulement du semestre](./Cours/infos_L2CUPGE_UPSSITECH.pdf) (2026)
+[Eléments sur le déroulement du semestre](./Cours/infos_2a_cpi_UPSSITECH.pdf) (2026)
 
 ## Cours
 * [Eléments introductifs sur les structures de données](./Cours/introduction_SdD.pdf) (2023)
 * [enum, union et typedef en langage C](./Cours/types_avances_C.pdf) (2023)
-
-* [TAD & Structures de Données en C]()
+* [Structures de données : des TAD à l'implémentation en Langage C](./Cours/SdD_C.pdf) (2026)
 
 ### Quelques liens 
 
