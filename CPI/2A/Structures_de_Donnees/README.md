@@ -31,12 +31,12 @@ export LIBGL_ALWAYS_INDIRECT=1
 
 ## Travaux Pratiques
 
-* **TP 1** : [prise en main](./TP/TP1.md) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/sum.c) (2026)
-* **TP 2** : [utilisation de structure simple](./TP/TP2.md) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/jeucarte.c) (2026)
+* **TP 1** : [prise en main](./TP/TP1.md) et [solution](./TP/solutions/sum.c) (2026)
+* **TP 2** : [utilisation de structure simple](./TP/TP2.md) et [solution](./TP/solutions/jeucarte.c) (2026)
 * **TP 3 & 4** : [exploration de labyrinthes](./TP/TP3-4.md) et [début de solution](./TP/solutions/labyrinthe.zip) (2026)
    * [implémentation d'une pile](https://github.com/truillet/upssitech/blob/master/CPI/2A/Structures_de_Donnees/code/stack.zip)
-* **TP 5** : [compilation séparée](./L2/SDD/TP/TP5.md) et [solution](./TP/solutions/tp5.zip) (2026)
-* **TP 6 & 7** : [Graphes - partie 1](./SDD/TP/TP6-7.md) et [début de solution](./TP/solutions/tp6_7.zip) (2026)
+* **TP 5** : [compilation séparée](./TP/TP5.md) et [solution](./TP/solutions/tp5.zip) (2026)
+* **TP 6 & 7** : [Graphes - partie 1](./TP/TP6-7.md) et [début de solution](./TP/solutions/tp6_7.zip) (2026)
 * **TP 8** : [Graphes - partie 2](./TP/TP8.md) (2025)
 ```mermaid
  graph TD;
