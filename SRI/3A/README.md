@@ -5,11 +5,13 @@
 * **TD1** - [Lois Psycho-Physiques](https://github.com/truillet/upssitech/blob/master/SRI/3A/TD/td1.md) (2026)
 * **TD2** - [Conception de systèmes interactifs](https://github.com/truillet/upssitech/blob/master/SRI/3A/TD/td_CSI.md) (2026)
 
-* **Facteurs Humains** :  [La psychologie cognitive en capsules](https://cogcaps.univ-tlse2.fr) (collaboration avec l'UT2J)
+* **Facteurs Humains** :
+   * [La psychologie cognitive en capsules](https://cogcaps.univ-tlse2.fr) (collaboration avec l'UT2J)
+   * [MéthodoCap's - La boîte à outils de la démarche scientifique](https://uoh.fr/ressources/?fiche=7796336e-9974-46d3-8d25-0f1429f6ae8a)
 
 * **Projet** - [Bureau d'études](https://github.com/truillet/upssitech/blob/master/SRI/3A/TD/BS_prototypage.pdf) (2026)
 
-**Le travail réalisé sera *noté* – notes issues du brainstorming, scénario de conception, prototypes et photographies éventuelles et code produit - est à adresser par mél à l’adresse suivante : Philippe.Truillet@upssitech.fr avant le Vendredi 20 février 2026 23h55 GMT (un accusé de réception sera envoyé en retour)**
+**Le travail réalisé sera *noté* – notes issues du brainstorming, scénario de conception, prototypes et photographies éventuelles et code produit - est à adresser par mél à l’adresse suivante : Philippe.Truillet@upssitech.fr avant le Vendredi 12 février 2027 23h55 GMT (un accusé de réception sera envoyé en retour)**
 
 ### Quelques liens et articles "à lire" ou "écouter"
 * [L’interaction humain-machine, des années 1960 à l’intelligence artificielle, itinéraire d’un pionnier - portrait de Michel Beaudoin-Lafon](https://theconversation.com/linteraction-humain-machine-des-annees-1960-a-lintelligence-artificielle-itineraire-dun-pionnier-255326)
